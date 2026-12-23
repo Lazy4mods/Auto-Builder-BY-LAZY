@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "autobuilder",
+  "version": "0.1.0",
+  "name": "Auto Builder",
+  "environment": "client",
+  "entrypoints": { "client": ["buildhelper.BuildHelper"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.0", "fabric-api": "*" }
+}
